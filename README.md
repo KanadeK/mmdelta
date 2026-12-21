@@ -7,7 +7,7 @@
 [![CI](https://github.com/KanadeK/mmdelta/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/mmdelta/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/mmdelta)](https://github.com/KanadeK/mmdelta/releases/latest)
 [![Node.js 22.13+](https://img.shields.io/badge/node-%3E%3D22.13-43853d)](https://nodejs.org/)
-[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 </div>
 
@@ -137,4 +137,4 @@ The [dated overlap audit](docs/research.md) distinguishes mmdelta from Mermaid C
 
 ## Contributing and security
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the test-first workflow and [SECURITY.md](SECURITY.md) for private vulnerability reporting. The project is available under the [MIT License](LICENSE).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the test-first workflow and [SECURITY.md](SECURITY.md) for private vulnerability reporting. The project is available under the [MITNC-1.0](LICENSE).
